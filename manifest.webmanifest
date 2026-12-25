@@ -1,0 +1,33 @@
+{
+  "name": "VISTA — Персональная ОС жизни и путешествий",
+  "short_name": "VISTA",
+  "description": "Финансы, 3D-карта путешествий, переезд, цели, здоровье, дневник, ИИ-ассистент и Life Wrapped.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0E11",
+  "theme_color": "#0B0E11",
+  "lang": "ru",
+  "categories": ["lifestyle", "finance", "travel", "health"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
